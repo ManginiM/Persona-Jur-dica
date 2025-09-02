@@ -1,0 +1,14 @@
+
+Roles:
+Contenidista
+Buscador: Lud
+Escritor: Lud y Solange
+Corrector: Lud y Brisa
+Orador / Presentadora: Solange
+Programador
+Frontend:Kiri
+Backend: Lud y Kiri
+Desarrollador de Chatbot: Lud, Solange, Brisa, Kiri
+Diseñador
+Diseño UI/UX: Kiri y Brisa 
+
