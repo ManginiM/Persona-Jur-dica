@@ -13,7 +13,7 @@
         <div class="absolute inset-0 bg-gradient-to-b from-blue-700/60 to-blue-300/20"></div>
         <div class="absolute inset-0 z-20 flex flex-col items-center justify-center text-center px-6">
             <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white drop-shadow-xl">Persona Jurídica</h1>
-            <p class="mt-3 text-lg md:text-xl text-white drop-shadow-md">Todo lo que necesitas saber sobre su definición y regulación</p>
+            <p class="mt-3 text-lg md:text-xl text-white drop-shadow-md">Todo lo que necesitas saber sobre su definición, clasificación y regulación en Argentina</p>
         </div>
     </header>
 
@@ -33,6 +33,9 @@
                     Artículo 141 - CCCN:<br>
                     "Son personas jurídicas todos los entes a los que el ordenamiento jurídico les confiere aptitud para adquirir derechos y contraer obligaciones para el cumplimiento de su objeto y que no sean personas humanas."
                 </blockquote>
+                <p class="text-gray-700 mt-3">
+                    Las personas jurídicas pueden ser creadas con fines públicos o privados y son responsables de cumplir con obligaciones legales, fiscales y administrativas según su naturaleza.
+                </p>
             </article>
 
             <!-- Clasificación -->
@@ -144,24 +147,44 @@
                 <h2 class="text-3xl font-bold text-center bg-blue-100 py-2 rounded mb-4">Inscripción de las Personas Jurídicas</h2>
                 <p class="text-gray-700 mb-2">El nacimiento efectivo de una persona jurídica requiere inscripción en los organismos de control correspondientes:</p>
 
-                <h3 class="font-semibold mt-2">Nivel Nacional:</h3>
+                <!-- Nivel Nacional -->
+                <h3 class="font-semibold mt-2">Nivel Nacional</h3>
                 <ul class="list-disc list-inside text-gray-700 mb-2">
-                    <li>Inspección General de Justicia (IGJ).</li>
-                    <li>Competencia: Ciudad Autónoma de Buenos Aires.</li>
-                    <li>Modalidad: trámites presenciales y virtuales.</li>
+                    <li>Inspección General de Justicia (IGJ)</li>
+                    <li>Competencia: Ciudad Autónoma de Buenos Aires</li>
+                    <li>Modalidad: trámites presenciales y virtuales</li>
+                    <li>Requisitos Generales: estatuto o contrato social, actas societarias, constancias de domicilio, documentación certificada, clave fiscal, formularios, estados contables, declaración jurada de beneficiario final y certificación de libros contables.</li>
                 </ul>
+                <p class="text-blue-700 font-semibold"><a href="https://personasjuridicas.misiones.gob.ar/requisitos/?utm_" target="_blank">Enlace Oficial IGJ</a></p>
 
-                <h3 class="font-semibold mt-2">Nivel Provincial (ej. Misiones):</h3>
+                <!-- Nivel Provincial -->
+                <h3 class="font-semibold mt-4">Nivel Provincial (Misiones)</h3>
                 <ul class="list-disc list-inside text-gray-700 mb-2">
-                    <li>Dirección de Personas Jurídicas y Registro Público de Comercio.</li>
-                    <li>Información, horarios y trámites: Secretaría de Personas Jurídicas Misiones.</li>
+                    <li>Dirección General de Personas Jurídicas y Registro Público de Comercio</li>
+                    <li>Competencia: Provincia de Misiones</li>
+                    <li>Modalidad: trámites presenciales y a distancia</li>
+                    <li>Requisitos: reserva de nombre, escritura pública certificada, acreditación de capital, planilla de datos de miembros, declaración jurada UIF, informe contable, constancias fiscales, certificación de libros, PSA si corresponde.</li>
                 </ul>
+                <p class="text-blue-700 font-semibold"><a href="https://personasjuridicas.misiones.gob.ar/?utm_source=chatgpt.com" target="_blank">Enlace Oficial Provincial</a></p>
 
-                <h3 class="font-semibold mt-2">Nivel Municipal (ej. Posadas):</h3>
+                <!-- Nivel Municipal -->
+                <h3 class="font-semibold mt-4">Nivel Municipal (Posadas)</h3>
                 <ul class="list-disc list-inside text-gray-700">
-                    <li>Se requiere inscripción o habilitación municipal.</li>
-                    <li>Se gestiona en Municipalidad de Posadas, área de habilitaciones comerciales y jurídicas.</li>
-                    <li>Documentación: estatuto/contrato social inscripto, constancia de CUIT y documentos sobre local o sede.</li>
+                    <li>Municipalidad de Posadas</li>
+                    <li>Competencia: Ciudad de Posadas</li>
+                    <li>Modalidad: trámites presenciales</li>
+                    <li>Requisitos: estatuto o contrato social inscripto, constancia de CUIT, documentación de local o sede, formulario de inscripción municipal y pago de tasas.</li>
+                </ul>
+                <p class="text-blue-700 font-semibold"><a href="https://www.posadas.gob.ar/guiatramite?utm_source=chatgpt.com" target="_blank">Enlace Oficial Municipal</a></p>
+
+                <!-- Información adicional -->
+                <p class="text-gray-700 mt-4">
+                    Además, es recomendable consultar las normas específicas de cada tipo de persona jurídica, como sociedades por acciones, cooperativas, fundaciones y asociaciones civiles, para conocer requisitos especiales de funcionamiento, obligaciones contables y fiscales. Recursos adicionales:
+                </p>
+                <ul class="list-disc list-inside text-gray-700">
+                    <li><a href="https://www.argentina.gob.ar/inspeccion-general-de-justicia" target="_blank" class="text-blue-700 hover:underline">IGJ - Información Oficial</a></li>
+                    <li><a href="https://www.argentina.gob.ar/afip" target="_blank" class="text-blue-700 hover:underline">AFIP - Registro de CUIT</a></li>
+                    <li><a href="https://www.argentina.gob.ar/ingresos-brutos" target="_blank" class="text-blue-700 hover:underline">Ingresos Brutos - Información Fiscal</a></li>
                 </ul>
             </article>
 
@@ -200,6 +223,9 @@
                class="block text-center bg-blue-300 hover:bg-blue-400 text-white font-semibold py-3 px-4 rounded-xl shadow transition">
                 Ver Artículo Oficial
             </a>
+            <br>
+            <a href="{{ route('simple.login') }}" class="bg-green-600 text-white py-2 px-4 rounded">Cargar datos</a>
+
         </aside>
 
     </section>
@@ -237,10 +263,17 @@
     const btnGo     = document.getElementById('searchGo');
     const fab       = document.getElementById('searchFab');
 
+    function normalizeText(text) {
+        return text
+            .toLowerCase()
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "");
+    }
+
     function filter(q) {
-        const query = (q || '').toLowerCase().trim();
+        const query = normalizeText(q || '');
         cards.forEach(card => {
-            const hay = card.textContent.toLowerCase().includes(query);
+            const hay = normalizeText(card.textContent).includes(query);
             card.style.display = hay ? '' : 'none';
         });
     }
@@ -269,5 +302,12 @@
     window.addEventListener('keydown', e => { if(e.key==='Escape') restore(); });
     input.addEventListener('input', e => { if(!e.target.value) filter(''); });
     </script>
+
+    <!-- Footer -->
+    <footer class="bg-blue-100 text-gray-700 py-6 mt-auto">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            © {{ date('Y') }} - Ludmila Ciancia Arias. Todos los derechos reservados.
+        </div>
+    </footer>
 </div>
 @endsection

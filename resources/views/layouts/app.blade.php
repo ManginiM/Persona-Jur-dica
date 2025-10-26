@@ -29,7 +29,7 @@
     <!-- Header principal -->
     <header class="bg-blue-700 text-white shadow-md">
         <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
-            <a href="{{ url('/') }}" class="text-2xl font-bold">Mi Proyecto</a>
+            <a href="{{ url('/') }}" class="text-2xl font-bold">ECO6-Derecho</a>
 
             <!-- Navegación -->
             <nav class="space-x-4 hidden md:flex">
@@ -47,12 +47,6 @@
         @yield('content')
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-blue-100 text-gray-700 py-6 mt-auto">
-        <div class="max-w-7xl mx-auto px-6 text-center">
-            © {{ date('Y') }} - Ludmila Ciancia Arias. Todos los derechos reservados.
-        </div>
-    </footer>
 
 </body>
 </html>
