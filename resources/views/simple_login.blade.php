@@ -10,7 +10,8 @@
         <div class="bg-red-100 text-red-700 p-2 mb-4 rounded">{{ $errors->first() }}</div>
     @endif
 
-    <form method="POST" action="{{ route('simple.login.post') }}">
+    <form method="POST" action="{{ route('simple.login.post') }}?next={{ request('next') }}">
+
         @csrf
         <label class="block mb-2">Nombre</label>
         <input name="name" class="w-full border p-2 rounded mb-4" value="{{ old('name') }}" required>

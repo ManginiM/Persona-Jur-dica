@@ -8,7 +8,7 @@
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Google Fonts (opcional) -->
+    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 
     <style>
@@ -26,19 +26,10 @@
 </head>
 <body class="flex flex-col min-h-screen">
 
-    <!-- Header principal -->
+    <!-- Header sin menú -->
     <header class="bg-blue-700 text-white shadow-md">
         <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
-            <a href="{{ url('/') }}" class="text-2xl font-bold">ECO6-Derecho</a>
-
-            <!-- Navegación -->
-            <nav class="space-x-4 hidden md:flex">
-                <a href="{{ url('/') }}" class="hover:underline">Inicio</a>
-                <a href="{{ url('/persona-juridica') }}" class="hover:underline">Persona Jurídica</a>
-                <a href="{{ url('/contacto') }}" class="hover:underline">Contacto</a>
-            </nav>
-
-
+            <span class="text-2xl font-bold">ECO6-Derecho</span>
         </div>
     </header>
 
@@ -46,7 +37,6 @@
     <main class="flex-1">
         @yield('content')
     </main>
-
 
 </body>
 </html>

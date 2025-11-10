@@ -9,35 +9,45 @@ class PreguntaController extends Controller
 {
     public function __construct()
     {
-        $this->middleware('simple.auth'); // solo usuarios logueados
+        $this->middleware('simple.auth');
+    }
+
+    public function index()
+    {
+        $preguntas = Pregunta::all();
+        return view('preguntas', compact('preguntas'));
     }
 
     public function store(Request $request)
     {
         $request->validate([
-            'pregunta' => 'required|string',
+            'pregunta' => 'required|string|unique:preguntas,pregunta',
             'contenido' => 'required|string',
         ]);
-    
-        Pregunta::create([
-            'pregunta' => $request->pregunta,
-            'contenido' => $request->contenido,
-        ]);
-    
-        return back()->with('success', 'Pregunta cargada correctamente');
-    }
-    
-    
 
-    public function index()
-    {
-        return view('preguntas'); // formulario
+        Pregunta::create($request->only('pregunta','contenido'));
+        return back()->with('success','Pregunta cargada');
     }
-    
+
+    public function update(Request $request, Pregunta $pregunta)
+    {
+        $request->validate([
+            'pregunta' => 'required|string|unique:preguntas,pregunta,'.$pregunta->id,
+            'contenido' => 'required|string',
+        ]);
+
+        $pregunta->update($request->only('pregunta','contenido'));
+        return back()->with('success','Actualizada');
+    }
+
+    public function destroy(Pregunta $pregunta)
+    {
+        $pregunta->delete();
+        return back()->with('success','Eliminada');
+    }
+
     public function getAllJson()
     {
-        return response()->json(Pregunta::all()); // datos para chatbot
+        return response()->json(Pregunta::all());
     }
-    
 }
-
